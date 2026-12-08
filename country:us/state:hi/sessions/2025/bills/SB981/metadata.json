@@ -236,6 +236,7 @@
     "division_id": "ocd-division/country:us/state:hi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T05:05:16Z"
+    "logs_latest_update": "2026-12-08T05:05:16Z",
+    "text_extraction_latest_update": "2026-12-08T07:32:44.794609Z"
   }
 }
