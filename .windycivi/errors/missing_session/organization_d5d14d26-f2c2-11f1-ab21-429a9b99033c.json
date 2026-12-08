@@ -1,0 +1,14 @@
+{
+  "name": "Hawaii State Legislature",
+  "classification": "legislature",
+  "parent_id": null,
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:hi/government",
+    "name": "Hawaii",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:hi"
+  }
+}
